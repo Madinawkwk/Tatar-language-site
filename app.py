@@ -14,5 +14,13 @@ def first_lesson():
 def second_lesson():
     return render_template('secondlesson.html')
 
+@app.route('/third_lesson_page')
+def second_lesson():
+    return render_template('thirdlesson.html')
+
+@app.route('/fourth_lesson_page')
+def second_lesson():
+    return render_template('fourthlesson.html')
+
 if __name__ == '__main__':
     app.run(debug=True)
